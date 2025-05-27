@@ -1,1 +1,22 @@
-Welcome to the Mistwood wiki!
+# 🌲 Welcome to Mistwood
+
+Mistwood is a fictional world designed for storytelling, exploration, and creative development. This wiki serves as a centralized reference for the people, places, creatures, history, and concepts of the Mistwood universe.
+
+Whether you're here to read, research, or just explore, this is your portal into the ever-evolving realm of Mistwood.
+
+
+## ⚖️ License and Usage
+
+All content on this wiki is licensed under the
+[**Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)**](https://creativecommons.org/licenses/by-sa/4.0/)](https://creativecommons.org/licenses/by-sa/4.0/).
+This allows others to share and adapt the material for any purpose, even commercially, as long as appropriate credit is given and any derivative works are licensed under the same terms.
+
+[[Click here to learn more about this license.](https://creativecommons.org/licenses/by-sa/4.0/)](https://creativecommons.org/licenses/by-sa/4.0/)
+
+If you have questions about the license or usage, feel free to ask them on the [Discord server](https://discord.gg/jWeY3PWNXQ).
+
+## 🛠️ Notes
+
+This is a work in progress. Some pages may be incomplete, placeholders, or under construction.
+
+So far, only about three months' worth of notes have been transferred from over a year of accumulated material. Most of Mistwood’s content still exists in external documents or rough outlines and will be added gradually.
