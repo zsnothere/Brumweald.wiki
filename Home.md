@@ -8,10 +8,8 @@ Whether you're here to read, research, or just explore, this is your portal into
 ## ⚖️ License and Usage
 
 All content on this wiki is licensed under the
-[**Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)**](https://creativecommons.org/licenses/by-sa/4.0/)](https://creativecommons.org/licenses/by-sa/4.0/).
+[**Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)**](https://creativecommons.org/licenses/by-sa/4.0/)(https://creativecommons.org/licenses/by-sa/4.0/).
 This allows others to share and adapt the material for any purpose, even commercially, as long as appropriate credit is given and any derivative works are licensed under the same terms.
-
-[[Click here to learn more about this license.](https://creativecommons.org/licenses/by-sa/4.0/)](https://creativecommons.org/licenses/by-sa/4.0/)
 
 If you have questions about the license or usage, feel free to ask them on the [Discord server](https://discord.gg/jWeY3PWNXQ).
 
