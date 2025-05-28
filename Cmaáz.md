@@ -1,5 +1,5 @@
 # Cmaáz
-> ⚠️ **Content Note:** The following section describes biological parasitism, including brain displacement and host body usage. It may be unsettling for some readers.
+> ⚠️ **Content Note:** The following page describes biological parasitism, including brain displacement and host body usage. It may be unsettling for some readers.
 
 ![image](https://github.com/user-attachments/assets/89958185-751f-4276-a92b-b06756769974)
 
