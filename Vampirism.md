@@ -1,3 +1,5 @@
+> ⚠️ **Content Note:** This page contains descriptions of blood-based parasitism, biological mutation, and mild sexual transmission themes.
+
 # Vampirism
 
 Vampirism is caused by a rare microscopic organism that feeds on blood and gradually alters its host's biology through successive stages of evolution.
