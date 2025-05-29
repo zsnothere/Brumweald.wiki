@@ -1,5 +1,8 @@
 **Link Tags:**
   * 🔞 - Entire page is above the general 13+ rating. (e.g., mature themes, explicit content)
   * ⚠️ - Page contains one or more sections with a higher rating (e.g., darker content, body horror, etc.)
-  * 🅧 - Page contains non-CC BY-SA 4.0 content (e.g., another license, or restricted-use text)
-  * 🔒 - Page contains non-reusable or copyrighted material (rare, for exceptions only)
+  * 🅧 - Contains text or other non-image content under a license other than CC BY-SA 4.0
+  * 🔒 - Page contains non-reusable or copyrighted material
+  * 🔗 - External link
+  * 🈸 - Contains heavy usage of Mistwood-specific terms
+  * 🌐 - Has translations available (will probably reverse the meaning of this tag once more pages have translations available)
