@@ -18,11 +18,13 @@
   * [Rḋewk̇](Rḋewk̇)
 
 **Recently Updated:**
-> *Three most recent changes and associated pages.*
+> *Three most recent changes (not including updating Recently Added and Recently Updated sections of sidebar) and associated pages.*
   * Fixed formatting of content warning in [Vampirism ⚠️](Vampirism) page.
   * Content warning added to [Vampirism ⚠️](Vampirism) page for blood, parasitism, and sexual transmission of disease.
   * Added link tags to [Vampirism ⚠️](Vampirism) page.
 
 [⚠️ Content Guidelines](Content-Guidelines)
+
 [🅧 Licensing & Attribution](Licensing)
+
 [💬 Join the Discord 🔗](https://discord.gg/jWeY3PWNXQ)
