@@ -18,8 +18,8 @@
   * [Licensing](Licensing)
   * [Content Guidelines](Content-Guidelines)
 
-[⚠️ Content Guidelines](Content-Guidelines)
+[📘 Content Guidelines](Content-Guidelines)
 
-[🅧 Licensing & Attribution](Licensing)
+[⚖️ Licensing & Attribution](Licensing)
 
 [💬 Join the Discord 🔗](https://discord.gg/jWeY3PWNXQ)
