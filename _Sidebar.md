@@ -13,9 +13,9 @@
 
 **Recently Added:**
 > *Three newest pages.*
+  * [Translations](Translations)
   * [Licensing](Licensing)
   * [Content Guidelines](Content-Guidelines)
-  * [Vampirism ⚠️](Vampirism)
 
 [⚠️ Content Guidelines](Content-Guidelines)
 
