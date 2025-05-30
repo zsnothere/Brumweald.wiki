@@ -6,6 +6,7 @@
   * 🔗 - External link
   * 🈸 - Contains heavy usage of Mistwood-specific terms
   * 🌐 - Has translations available (will probably reverse the meaning of this tag once more pages have translations available)
+> Note: External links (🔗) are not marked with 🅧 or 🔒, even if their content is under a different license. 🅧 and 🔒 are only used to indicate licensing exceptions within this wiki’s own content.
 
 **Explore:**
   * [Magic Systems](Magic)
