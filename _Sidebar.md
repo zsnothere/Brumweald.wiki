@@ -13,15 +13,9 @@
 
 **Recently Added:**
 > *Three newest pages.*
+  * [Licensing](Licensing)
   * [Content Guidelines](Content-Guidelines)
   * [Vampirism ⚠️](Vampirism)
-  * [The JHerraic Tradition](The-JHerraic-Tradition)
-
-**Recently Updated:**
-> *Three most recent changes (not including updating Recently Added and Recently Updated sections of sidebar) and associated pages.*
-  * Created [Content Guidelines page](Content-Guidelines).
-  * Fixed formatting of content warning in [Vampirism ⚠️](Vampirism) page.
-  * Content warning added to [Vampirism ⚠️](Vampirism) page for blood, parasitism, and sexual transmission of disease.
 
 [⚠️ Content Guidelines](Content-Guidelines)
 
