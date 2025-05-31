@@ -4,6 +4,7 @@ Mistwood is a fictional world designed for storytelling, exploration, and creati
 
 Whether you're here to read, research, or just explore, this is your portal into the ever-evolving realm of Mistwood.
 
+> ♿ This wiki aims to be accessible. If you experience difficulty using it, [let us know on Discord 🔗](https://discord.gg/jWeY3PWNXQ) or contact the creator.
 
 ## ⚖️ License and Usage
 
