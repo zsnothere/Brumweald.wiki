@@ -5,3 +5,5 @@ Except where otherwise noted, content on this wiki is licensed under the followi
 **Image Attribution:** Some illustrations on this wiki were created using AI-based generation tools to assist with visualization. These are not intended to replace or imitate human artists. They are used purely for non-commercial, illustrative purposes in the context of personal worldbuilding. Attribution is provided when other sources are used.
 
 **Community & Feedback:** Join the discussion or share feedback on [Discord 🔗](https://discord.gg/jWeY3PWNXQ).
+
+> ♿ This wiki aims to be accessible. If you experience difficulty using it, [let us know on Discord 🔗](https://discord.gg/jWeY3PWNXQ) or contact the creator.
