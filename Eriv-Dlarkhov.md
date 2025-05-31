@@ -5,5 +5,7 @@ Eriv Dlarkhov was known for a while as one of the greatest [magic](magic) users 
 ![Portrait of Eriv Dlarkhov at age 14. A young, humanoid reptilian character with green scales, large green eyes, and short curly brown hair. He wears a light brown robe and stands in a sunlit village with stone buildings and tropical plants. His expression is calm and curious.](https://github.com/user-attachments/assets/b02bf6c3-bea0-478a-9fc1-913c26b373b5)
 *AI-generated image. Public domain under U.S. law. No copyright claimed.*
 
+In his later years, Eriv married [Njü Podzim](Njü-Podzim).
+
 ![Portrait of Eriv Dlarkhov at age 36. He has bright blue eyes, green scales, and short dark hair styled upward with a trimmed beard. He wears a brown and cream robe, standing in a peaceful, sunlit village with stone buildings and tropical plants.](https://github.com/user-attachments/assets/f4a9ecb5-2604-46f3-8b0c-157d46787896)
 *AI-generated image. Public domain under U.S. law. No copyright claimed.*
