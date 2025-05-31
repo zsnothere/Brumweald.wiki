@@ -15,7 +15,7 @@ Over time, the organism gained the ability to keep a host biologically active ev
 
 In contrast, "living vampires" retain more of their original biology. They may exhibit enhanced abilities but are not dependent on blood for survival and can function normally in sunlight and with standard food intake.
 
-![](https://media.discordapp.net/attachments/1234993922447642758/1279611694821281893/SPOILER_file-4S1E9KvzAad57gVq1gF0cNZ5.png?ex=68370d82&is=6835bc02&hm=fba576b3785cd8cb3639ea2eeaf201f0f247088e4b2ee0f0416bd003ef3c7dd8&=&format=webp&quality=lossless&width=968&height=968)
+![A vampire with pale skin and prominent fangs, dressed in a dark, formal Victorian-style suit. He stands in a dimly lit stone room with candles in the background, evoking a gothic or aristocratic atmosphere.](https://media.discordapp.net/attachments/1234993922447642758/1279611694821281893/SPOILER_file-4S1E9KvzAad57gVq1gF0cNZ5.png?ex=68370d82&is=6835bc02&hm=fba576b3785cd8cb3639ea2eeaf201f0f247088e4b2ee0f0416bd003ef3c7dd8&=&format=webp&quality=lossless&width=968&height=968)
 *AI-generated image. Public domain under U.S. law. No copyright claimed.*
 
 ## Advanced Adaptations
