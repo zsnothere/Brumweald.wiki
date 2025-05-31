@@ -1,3 +1,5 @@
+# Emovri Vërinwokh
+
 ![Portrait of Emovri Vërinwokh at age 12. A young, humanoid reptilian character with green scales, large green eyes, and wavy dark hair swept mostly to one side. She wears a simple sleeveless wrap-style top and stands in a peaceful village setting with traditional buildings in the background.](https://github.com/user-attachments/assets/a0be6e96-101b-4a46-abf3-a21d758dc47e)
 *AI-generated image. Public domain under U.S. law. No copyright claimed.*
 
