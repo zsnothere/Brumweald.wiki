@@ -1,7 +1,7 @@
 **Link Tags:**
   * 🔞 - Entire page is above the general 13+ rating. (e.g., mature themes, explicit content)
   * ⚠️ - Page contains one or more sections with a higher rating (e.g., darker content, body horror, etc.)
-  * 🅧 - Contains text or other non-image content under a license other than CC BY-SA 4.0
+  * 🅧 - Contains text or other non-image content under a license other than [CC BY-SA 4.0 🔗](https://creativecommons.org/licenses/by-sa/4.0/)
   * 🔒 - Page contains non-reusable or copyrighted material
   * 🔗 - External link
   * 🈸 - Contains heavy usage of Mistwood-specific terms
