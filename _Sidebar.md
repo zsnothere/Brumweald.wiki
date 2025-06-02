@@ -13,7 +13,6 @@
   * *More to explore coming soon. For now, check the Pages sidebar for more topics to explore.*
 
 **Recently Added:**
-> *Three newest pages.*
   * [Translations](Translations)
   * [Licensing](Licensing)
   * [Content Guidelines](Content-Guidelines)
