@@ -1,4 +1,4 @@
 # Khihkken
 
 ![Two khihkken standing in a rocky, desert-like environment. Both have reptilian features and wear practical, layered armor. The larger green-scaled figure, the male, has prominent spines along the head and back, while the smaller brown-scaled figure, the female, stands to the right of him. Their attire and posture suggest they are warriors or travelers.](https://media.discordapp.net/attachments/1234993922447642758/1277631167545348179/file-YTQ4cs7fCfzprstJVMX9aOn8.png?ex=6837193f&is=6835c7bf&hm=61b4a7e14bfbcaa83a0dab41a20cc309cedffc121ebaa0e06c27db55f98e6114&=&format=webp&quality=lossless&width=968&height=968)
-*AI-generated image. Public domain under U.S. law. No copyright claimed.*
+*AI-generated image. Public domain under U.S. law. No copyright claimed. [Learn more.](https://github.com/zsnothere/Mistwood/wiki/Licensing#why-ai-generated-images-are-public-domain)*
