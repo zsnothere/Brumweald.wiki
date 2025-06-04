@@ -32,7 +32,7 @@ Cmaáz speech organs don't produce quite the same sounds as most other intellig
 |-----------------|----------|---------------|------|------------------|-------------|
 | Disrumpal       | !        | k             | t    | p                | ʔ           |
 | Stridulation    |          | ʃ             | s    | z                | ɸ           |
-| Membral         |          |               |      | ŋ                | m           |
+| Membral         |          |               |      | m                | ŋ           |
 > Blank cells correspond to impossible combinations of place of articulation and manner of articulation.
 
 - **Plectral** sounds are produced using a sound apparatus, located near the end of the wings. At the end of an upward wing stroke, the wings are clapped, and modified r-veins meet at a high speed.
