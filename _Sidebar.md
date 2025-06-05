@@ -13,9 +13,9 @@
   * *More to explore coming soon. For now, check the Pages sidebar for more topics to explore.*
 
 ### **Recently Added:**
-  * [Njü Podzim](Njü-Podzim)
-  * [Khanwö Dlarkhov](Khanwö-Dlarkhov)
-  * [Ghövi Dlarkhov](Ghövi-Dlarkhov)
+  * [Rlola](Rlola)
+  * [Khanwen Khattsin](Khanwen-Khattsin)
+  * [Ttankhett Khattsin](Ttankhett-Khattsin)
 
 ---
 
