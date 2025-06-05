@@ -11,3 +11,7 @@ People in Khinhatt have a given name, something chosen by their mother, often di
 ## Military
 
 Generally, in Khinhatt's military, women are leaders and typically don't go out and physically fight, while men do fight but often don't lead. This is mainly caused by a belief that women are smarter and more strategically focused, while men are stronger and more willing to risk their lives. Khinhatt's military has been extremely successful over its long time in action.
+
+## Signatures
+
+To sign documents, people stamp their fingerprints. Often, different fingers are used for different levels of security and formality.
