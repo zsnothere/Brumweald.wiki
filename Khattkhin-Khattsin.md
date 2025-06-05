@@ -1,2 +1,6 @@
+# Khattkhin Khattsin
+
 ![Sketch-style portrait of Khattkhin Khattsin at age 25. She has dark, loosely tied-back hair, a calm and serious expression, and wears layered, practical clothing including a hooded jacket and a light scarf. A shoulder strap crosses her chest. The background is minimal, placing full focus on her appearance and demeanor.](https://media.discordapp.net/attachments/1234993922447642758/1282539105581924363/file-04lMeTC0l82BnKPEg5yZsKdv.png?ex=6841b3df&is=6840625f&hm=a70fddc484a31a4aa97f27786a271241dbadf3f44a3ebef657be1ca432d991b3&=&format=webp&quality=lossless&width=968&height=968)
 *AI-generated image. Public domain under U.S. law. No copyright claimed. [Learn more.](https://github.com/zsnothere/Mistwood/wiki/Licensing#why-ai-generated-images-are-public-domain)*
+
+Khattkhin Khattsin, daughter of [Khatt Ppadsin](https://github.com/zsnothere/Mistwood/wiki/Khattkhin-Khattsin/Khatt-Ppadsin), held many jobs throughout her life. She scouted potential resource sites and evaluated opportunities to invade enemy nations. She completed a handful of minor espionage missions, worked briefly as a miner, and assembled a wide variety of products. She had a finger in practically every pie, including literal pie. It was in chemistry that she found her true calling when the military hired her to develop chemical weapons.
