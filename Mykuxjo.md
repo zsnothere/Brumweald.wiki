@@ -1,6 +1,6 @@
 # Mykuxjo
 
-The Mykuxjo people generally have average physical builds and height. Their eyes are rounded, and their facial features tend to be soft rather than angular. Skin tones typically range from light to medium, though darker complexions are not uncommon. Hair comes in a wide variety of textures—from straight to curly—and is usually dark brown, red, or black. Lighter hair colors, including blonde, do occur but are less common.
+The Mykuxjo people, native to [Mohuxjo](Mohuxjo), generally have average physical builds and height. Their eyes are rounded, and their facial features tend to be soft rather than angular. Skin tones typically range from light to medium, though darker complexions are not uncommon. Hair comes in a wide variety of textures—from straight to curly—and is usually dark brown, red, or black. Lighter hair colors, including blonde, do occur but are less common.
 
 Eye color is diverse, with brown and blue being the most frequently seen. Rare variations such as red, black, and even purple eyes exist, though purple is especially uncommon. Among Mykuxjo women, slightly redder lips are sometimes noted, but this trait is subtle.
 
