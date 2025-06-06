@@ -8,3 +8,11 @@ Ündese clothing is highly insulated and layered. Traditional garments are made
 
 ![Two Ündese people standing side by side in a snowy landscape under an aurora-lit sky. They wear thick, fur-lined, patterned coats with geometric designs and animal motifs, including wolf faces on the man's coat. Their clothing is layered and insulated, reflecting a culture adapted to extreme cold.](https://media.discordapp.net/attachments/1234993922447642758/1287939354488082513/file-jMmQMkBnlBs4Qgc4fCzkg7rF.png?ex=68438cfe&is=68423b7e&hm=4fcb7e314db797f91abd2d3e5d72c8e47641c73ab73bebb27fb85bb4c0d3a272&=&format=webp&quality=lossless&width=968&height=968)
 *AI-generated image. Public domain under U.S. law. No copyright claimed. [Learn more.](https://github.com/zsnothere/Mistwood/wiki/Licensing#why-ai-generated-images-are-public-domain)*
+
+## Clothing
+
+The Ündese eventually began importing most of their clothing from [Ëlzho](Ëlzho), as the [Uvüm](Uvüm) are widely known for their ability to make nearly any style of clothing visually appealing. In addition to aesthetics, [Uvüm](Uvüm) tailors are highly skilled at optimizing garments for specific functions.
+
+Some Ündese clothing also comes from [Khinhatt](Khinhatt), though this is generally considered lower-quality and less desirable. While clothing from [Khinhatt](Khinhatt) is produced efficiently, affordably, and with solid construction, it is often viewed as less comfortable and less attractive. The [Khanwis](Khanwis) are known for imitating popular styles without much attention to the finer details that contribute to refined design.
+
+Despite the practicality of [Khanwis](Khanwis) garments, particularly their warmth, most Ündese prefer the stylish and comfortable clothing from [Ëlzho](Ëlzho), which remains in high demand across their communities.
