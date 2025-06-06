@@ -13,9 +13,9 @@
   * *More to explore coming soon. For now, check the Pages sidebar for more topics to explore.*
 
 ### **Recently Added:**
+  * [Mykuxjo](Mykuxjo)
   * [Ündese](Ündese)
   * [Rlola](Rlola)
-  * [Khanwen Khattsin](Khanwen-Khattsin)
 
 ---
 
