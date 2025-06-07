@@ -1,10 +1,10 @@
 # Licensing & Attribution
 
-This page explains the licensing of content on the Mistwood wiki, including default usage rights, [public domain 🔗](https://www.copyright.gov/help/faq/faq-definitions.html#publicdomain) materials, and how exceptions are handled.
+This page explains the licensing of content on the Brumweald wiki, including default usage rights, [public domain 🔗](https://www.copyright.gov/help/faq/faq-definitions.html#publicdomain) materials, and how exceptions are handled.
 
 # Default License: CC BY-SA 4.0
 
-Unless otherwise noted, all text content on this wiki and most other Mistwood content is licensed under the [Creative Commons Attribution-ShareAlike 4.0 International License 🔗](https://creativecommons.org/licenses/by-sa/4.0/).
+Unless otherwise noted, all text content on this wiki and most other Brumweald content is licensed under the [Creative Commons Attribution-ShareAlike 4.0 International License 🔗](https://creativecommons.org/licenses/by-sa/4.0/).
 
 This means you are free to:
   * Share - copy and redistribute the material in any medium or format
@@ -15,7 +15,7 @@ As long as you:
   * Share your adaptations under the same license ([CC BY-SA 4.0 🔗](https://creativecommons.org/licenses/by-sa/4.0/))
 
 # Use Guidelines
-All Mistwood content (except where otherwise noted) is under [CC BY-SA 4.0 🔗](https://creativecommons.org/licenses/by-sa/4.0/). When distributing, remixing, adapting, or building upon this work:
+All Brumweald content (except where otherwise noted) is under [CC BY-SA 4.0 🔗](https://creativecommons.org/licenses/by-sa/4.0/). When distributing, remixing, adapting, or building upon this work:
 
 It is required to:
   * Attribute credit to the creator.
@@ -25,7 +25,7 @@ It is preferred, ***BUT ABSOLUTELY NOT REQUIRED***, that you:
   * Appropriately and clearly identify parts that have been modified.
   * Maintain the same age rating.
   * Follow guidelines expressed in or around the work.
-  * Politely alert the creator that their content has been used. (A great place to do this is the [Mistwood Discord server 🔗](https://discord.gg/jWeY3PWNXQ).)
+  * Politely alert the creator that their content has been used. (A great place to do this is the [Brumweald Discord server 🔗](https://discord.gg/jWeY3PWNXQ).)
 
 # AI-Generated Images: Public Domain
 
