@@ -1,8 +1,8 @@
-# 🌲 Welcome to Mistwood
+# 🌲 Welcome to Brumweald
 
-Mistwood is a fictional world designed for storytelling, exploration, and creative development. This wiki serves as a centralized reference for the people, places, creatures, history, and concepts of the Mistwood universe.
+Brumweald, also known as Mistwood, is a fictional world designed for storytelling, exploration, and creative development. This wiki serves as a centralized reference for the people, places, creatures, history, and concepts of the Brumweald universe.
 
-Whether you're here to read, research, or just explore, this is your portal into the ever-evolving realm of Mistwood.
+Whether you're here to read, research, or just explore, this is your portal into the ever-evolving realm of Brumweald.
 
 > ♿ This wiki aims to be accessible. If you experience difficulty using it, [let us know on Discord 🔗](https://discord.gg/jWeY3PWNXQ) or contact the creator.
 
@@ -18,4 +18,4 @@ If you have questions about the license or usage, feel free to ask them on the [
 
 This is a work in progress. Some pages may be incomplete, placeholders, or under construction.
 
-So far, only about three months' worth of notes (about 325 of them) have been transferred from over a year of accumulated material (summing up to approximately 1,363 notes). Most of Mistwood’s content still exists in external documents or rough outlines and will be added gradually.
+So far, only about three months' worth of notes (about 325 of them) have been transferred from over a year of accumulated material (summing up to approximately 1,363 notes). Most of Brumweald’s content still exists in external documents or rough outlines and will be added gradually.
