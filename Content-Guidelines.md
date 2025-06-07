@@ -1,6 +1,6 @@
 # Content Guidelines
 
-This page explains how content is rated and tagged on this wiki. While Mistwood is written with a general audience in mind (13+), some pages contain mature or sensitive topics that may not be suitable for all readers. These guidelines help readers identify such content and navigate the wiki safely.
+This page explains how content is rated and tagged on this wiki. While Brumweald is written with a general audience in mind (13+), some pages contain mature or sensitive topics that may not be suitable for all readers. These guidelines help readers identify such content and navigate the wiki safely.
 
 # General Rating Policy
 Most pages are suitable for readers aged 13 and up. Themes such as fantasy violence, cultural conflict, death, and reproductive biology may appear, but are typically presented in a thoughtful, non-explicit manner and will contain a content warning. When a page includes darker or more mature material, it will be tagged accordingly. These sections and pages will include a brief in-page content note above the relevant material when appropriate, and all links to the page within this wiki will include tags denoting what content they include. However, tags are not guaranteed to be up to date.
