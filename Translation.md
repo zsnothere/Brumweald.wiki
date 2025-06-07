@@ -1,6 +1,6 @@
 # Translations
 
-This page explains how translations of Mistwood wiki content will be handled, including licensing considerations, contributor information, available languages, and where to find translated versions of specific pages.
+This page explains how translations of Brumweald wiki content will be handled, including licensing considerations, contributor information, available languages, and where to find translated versions of specific pages.
 
 # Language Navigation (When Available)
 When translations are added, each page will display a language navigation bar like this at the very top:
