@@ -6,6 +6,10 @@ Whether you're here to read, research, or just explore, this is your portal into
 
 > ♿ This wiki aims to be accessible. If you experience difficulty using it, [let us know on Discord 🔗](https://discord.gg/jWeY3PWNXQ) or contact the creator.
 
+## ⚠️ Disclaimer
+
+Brumweald contains fictional cultures and belief systems, including behaviors or values that may be morally complex or disturbing. Their inclusion is not an endorsement. This wiki documents the world as it exists within its fiction, not as a reflection of the author’s views.
+
 ## ⚖️ License and Usage
 
 All content on this wiki is licensed under the
@@ -28,3 +32,17 @@ If you'd like to support the development of Brumweald and help ensure its contin
   * Exclusive behind-the-scenes content, ideas, and prototypes
   * Exclusive chats
 > All core lore and story content will always be available for free here on the wiki. Patreon rewards are extras, not locked content.
+
+## 🙏 Credits and Thanks
+
+Special thanks to everyone who's offered feedback, ideas, or encouragement throughout the development of Brumweald. Whether you helped test early ideas, brainstormed names, shared kind words, or simply explored the wiki, thank you.
+
+Extra appreciation to patrons and community contributors who help keep this project alive and evolving.
+
+### Contributors and Supporters
+
+#### Patrons
+- Waffle
+- Jim Reitano
+
+> Don't see your name? Reach out on [Discord 🔗](https://discord.gg/jWeY3PWNXQ) if you’ve contributed and would like to be credited.
