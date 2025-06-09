@@ -1,2 +1,6 @@
 ![Two Pjortii individuals standing in a lush riverside meadow. Both have sun-kissed skin and light, wavy blond hair. The woman wears a braided hairstyle and a simple, earth-toned wrap, while the man has shoulder-length hair and a loose brown tunic with a braided cord. Their features are elegant and serene, reflecting the natural beauty of their surroundings.](https://media.discordapp.net/attachments/1234993922447642758/1288308849551609956/file-vqSNJUqFuCPDPGy4VIeo1OP9.png?ex=6846df5d&is=68458ddd&hm=974ec8b71ca2b9df0d89ea7040e7b3ee05b19551d2e114d6a28ca89814a1f219&=&format=webp&quality=lossless&width=968&height=968)
 *AI-generated image. Public domain under U.S. law. No copyright claimed. [Learn more.](https://github.com/zsnothere/Mistwood/wiki/Licensing#why-ai-generated-images-are-public-domain)*
+
+People from Pjortii are known for their distinct appearance. They are generally tall and slender, with bronzed skin and fine, straight hair, though some individuals may have slight curls. Blond(e) hair is by far the most common, and almost all of Pjortii's people have gray eyes. Facial hair is uncommon among men, as they typically struggle to grow full beards.
+
+Most of Pjortii's clothing comes from Ëlzho in the form of robes, dresses, and sandals.
