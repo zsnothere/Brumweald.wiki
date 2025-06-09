@@ -1,2 +1,3 @@
 ![Ündese woman standing in a snowy arctic landscape with mountains and northern lights in the background, wearing a detailed teal winter coat with fur lining and golden patterns, and gazing confidently forward with bright blue eyes.](https://media.discordapp.net/attachments/1234993922447642758/1287976178489102457/file-g3WB4N8UU2bm3MYfBIrXxsrW.webp?ex=6846fb0a&is=6845a98a&hm=42b096b869ce09ea349c922419702dd734ac41ebe5d3a21a6cbb8e96b453484a&=&format=webp&width=553&height=968)
+
 *AI-generated image. Public domain under U.S. law. No copyright claimed. [Learn more.](https://github.com/zsnothere/Mistwood/wiki/Licensing#why-ai-generated-images-are-public-domain)*
