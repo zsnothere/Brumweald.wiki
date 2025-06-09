@@ -14,3 +14,7 @@ The two eventually acquired a home using [Rḋewk̇](Rḋewk̇), the currency of
 
 ![Khatt Padsin and Nuw Khattsin, shown in a stylized portrait with both figures depicted in the foreground and again in muted profile behind them. Khatt Padsin wears a belted dark tunic with a stern expression, while Nuw Khattsin, a young girl, wears a simpler brown garment and looks forward with a calm gaze.](https://media.discordapp.net/attachments/1234993922447642758/1278560799245205566/SPOILER_file-H3A8bOJJrTwErBYx4a33XvKp.png?ex=68372f49&is=6835ddc9&hm=9e10fdd3589621dbad4595f6e9fc379dfae06ae8dd564bf9ad0798f003fe4836&=&format=webp&quality=lossless&width=968&height=968)
 *AI-generated image. Public domain under U.S. law. No copyright claimed. [Learn more.](https://github.com/zsnothere/Mistwood/wiki/Licensing#why-ai-generated-images-are-public-domain)*
+
+
+![Khatt Ppadsin at 44, a regal woman with long, dark wavy hair and green eyes, wearing ornate traditional robes richly embroidered with floral patterns. She stands near a calm river at sunset, with figures and a boat in the background.](https://media.discordapp.net/attachments/1234993922447642758/1295236722380111964/SPOILER_file-6pE5GmsWsa4IDLmwU3L0ZE6o.webp?ex=684706f2&is=6845b572&hm=8dbd225e133c315773f5c8d3fac6f58c837d6e41b4c5455f0deb5481b31ab6d0&=&format=webp&width=968&height=968)
+*AI-generated image. Public domain under U.S. law. No copyright claimed. [Learn more.](https://github.com/zsnothere/Mistwood/wiki/Licensing#why-ai-generated-images-are-public-domain)*
