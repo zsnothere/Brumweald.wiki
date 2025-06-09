@@ -1,0 +1,3 @@
+![Ündese man standing in a snowy arctic landscape beneath the northern lights, wearing a richly patterned fur-lined coat with decorative beadwork, snowflakes dusting his dark hair and full beard, and looking forward with bright blue eyes.](https://media.discordapp.net/attachments/1234993922447642758/1287977843468537908/file-NCKbfRgTLxpbYekXvYnsIN4T.png?ex=6846fc97&is=6845ab17&hm=7348ec8f259b747b6682b108b5d03d281ee7002a1e53462628858a9bcf11a2a0&=&format=webp&quality=lossless&width=553&height=968)
+
+*AI-generated image. Public domain under U.S. law. No copyright claimed. [Learn more.](https://github.com/zsnothere/Mistwood/wiki/Licensing#why-ai-generated-images-are-public-domain)*
