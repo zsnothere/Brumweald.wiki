@@ -13,6 +13,6 @@ Ündese clothing is highly insulated and layered. Traditional garments are made
 
 The Ündese eventually began importing most of their clothing from [Ëlzho](Ëlzho), as the [Uvüm](Uvüm) are widely known for their ability to make nearly any style of clothing visually appealing. In addition to aesthetics, [Uvüm](Uvüm) tailors are highly skilled at optimizing garments for specific functions.
 
-Some Ündese clothing also comes from [Khinhatt](Khinhatt), though this is generally considered lower-quality and less desirable. While clothing from [Khinhatt](Khinhatt) is produced efficiently, affordably, and with solid construction, it is often viewed as less comfortable and less attractive. The [Khanwis](Khanwis) are known for imitating popular styles without much attention to the finer details that contribute to refined design.
+Some Ündese clothing also comes from [Khinhatt ⚠️](Khinhatt), though this is generally considered lower-quality and less desirable. While clothing from [Khinhatt ⚠️](Khinhatt) is produced efficiently, affordably, and with solid construction, it is often viewed as less comfortable and less attractive. The [Khanwis](Khanwis) are known for imitating popular styles without much attention to the finer details that contribute to refined design.
 
 Despite the practicality of [Khanwis](Khanwis) garments, particularly their warmth, most Ündese prefer the stylish and comfortable clothing from [Ëlzho](Ëlzho), which remains in high demand across their communities.
