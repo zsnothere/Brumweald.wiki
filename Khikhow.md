@@ -1,6 +1,6 @@
 # Khikhow
 
-Khikhow is the native language of [Khinhatt](Khinhatt).
+Khikhow is the native language of [Khinhatt ⚠️](Khinhatt).
 
 ## Writing
 
