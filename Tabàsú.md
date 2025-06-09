@@ -1,0 +1,3 @@
+![Ündese child standing in a snowy tundra beneath glowing northern lights, wearing a teal and gold fur-lined winter coat with intricate patterns, pink-cheeked and wide-eyed with a slightly red nose from the cold.](https://media.discordapp.net/attachments/1234993922447642758/1288253754491015168/file-1ZoCLlJX1nlY230fy0SvQjc2.webp?ex=684754cd&is=6846034d&hm=2eb1c42d1addbc6fd1bc8b85e0782e1c5fe4710c8ea04a6bde94b097e1c6a896&=&format=webp&width=553&height=968)
+
+*AI-generated image. Public domain under U.S. law. No copyright claimed. [Learn more.](https://github.com/zsnothere/Mistwood/wiki/Licensing#why-ai-generated-images-are-public-domain)*
