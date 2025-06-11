@@ -13,9 +13,9 @@
   * *More to explore coming soon. For now, check the Pages sidebar for more topics to explore.*
 
 ### **Recently Added:**
-  * [Mykuxjo](Mykuxjo)
-  * [Ündese](Ündese)
-  * [Rlola](Rlola)
+  * [Souls](Souls)
+  * [Lizhéri Vërinwokh](Lizhéri-Vërinwokh)
+  * [Ravon Vërinwokh](Ravon-Vërinwokh)
 
 ---
 
