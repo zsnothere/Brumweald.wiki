@@ -22,7 +22,7 @@ If you have questions about the license or usage, feel free to ask them on the [
 
 This is a work in progress. Some pages may be incomplete, placeholders, or under construction.
 
-So far, only about four months' worth of notes (about 438 of them) have been transferred from over a year of accumulated material (summing up to approximately 1,363 notes). Most of Brumweald’s content still exists in external documents or rough outlines and will be added gradually.
+So far, only about four months' worth of notes (about 463 of them) have been transferred from over a year of accumulated material (summing up to approximately 1,363 notes). Most of Brumweald’s content still exists in external documents or rough outlines and will be added gradually.
 
 ## 💖 Support the Project
 
