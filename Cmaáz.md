@@ -10,7 +10,7 @@ Cmaáz find it very tough to survive outside of a host. While they can survive 
 
 ## Origins, Evolution, and Biology
 
-The cmaáz are an insectoid species native to Arzella, evolved from a now-extinct family of airborne invertebrates on the planet [Arzella](Arzella) that developed a method of manipulating host nervous systems via electrical impulses. The cmaáz co-opt host bodies not out of conquest or malice, but due to a long history of predation pressure that drove them toward sapience and concealment. Their use of host bodies is deeply tied to their survival, social structure, and even courtship, with their small, vibrant flying forms being primarily for mating and evasion.
+The cmaáz are an insectoid species native to [Arzella](Arzella), evolved from a now-extinct family of airborne invertebrates on the planet [Arzella](Arzella) that developed a method of manipulating host nervous systems via electrical impulses. The cmaáz co-opt host bodies not out of conquest or malice, but due to a long history of predation pressure that drove them toward sapience and concealment. Their use of host bodies is deeply tied to their survival, social structure, and even courtship, with their small, vibrant flying forms being primarily for mating and evasion.
 
 While their body plan resembles certain real-world butterflies, this is incidental—an evolutionary convergence based on camouflage and mating signaling. Their “butterfly-like” wings and small size allow them to move efficiently and go unnoticed in their environment, especially when fleeing conflict or searching for a suitable host.
 
