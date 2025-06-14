@@ -33,6 +33,11 @@ If you'd like to support the development of Brumweald and help ensure its contin
   * Exclusive chats
 > All core lore and story content will always be available for free here on the wiki. Patreon rewards are extras, not locked content.
 
+## 🤖 Ask the Brumweald Guide
+Looking for something specific or just have a question? Try using the [Brumweald Guide GPT 🔗](https://chatgpt.com/g/g-6836387bd1dc8191b377e1bb4e5b5929-brumweald-guide), a custom GPT designed to help answer questions about the world of Brumweald based on this wiki.
+
+> ⚠️ This is an experimental tool. While it does its best to stay accurate, it may occasionally overlook details, misinterpret information, or invent responses. Always double-check with the wiki for the most reliable information.
+
 ## 🙏 Credits and Thanks
 
 Special thanks to everyone who's offered feedback, ideas, or encouragement throughout the development of Brumweald. Whether you helped test early ideas, brainstormed names, shared kind words, or simply explored the wiki, thank you.
