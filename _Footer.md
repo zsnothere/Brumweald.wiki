@@ -8,4 +8,4 @@ Except where otherwise noted, content on this wiki is licensed under the followi
 
 > ♿ This wiki aims to be accessible. If you experience difficulty using it, [let us know on Discord 🔗](https://discord.gg/jWeY3PWNXQ) or contact the creator.
 
-> 💖 Brumweald is a community-supported project. If you’d like to help out, visit [Patreon 🔗](https://www.patreon.com/c/Brumweald).
+> 💖 Brumweald is a community-supported project. If you'd like to help out, visit [Patreon 🔗](https://www.patreon.com/c/Brumweald).
