@@ -1,2 +1,4 @@
 ![An ethereal, divine woman. She wears an intricately decorated gown adorned with gemstones, lace, and floral accents. Her braided hair is woven with flowers and jewels, and a glowing turquoise pendant rests on her chest. Her expression is calm and powerful.](https://media.discordapp.net/attachments/1234993922447642758/1305362249669673002/file-youCdgfoLPMYbShg8KYEKyW5.webp?ex=68517f14&is=68502d94&hm=43724cc4f4579f6f7924da53adff24080187723baed40e40a5877c7ee75be138&=&format=webp&width=553&height=968)
 *AI-generated image. Public domain under U.S. law. No copyright claimed. [Learn more.](https://github.com/zsnothere/Mistwood/wiki/Licensing#why-ai-generated-images-are-public-domain)*
+
+Vomeri, the supreme god of the [Uvüm](Uvüm) religion, is often seen as the goddess of wisdom.
