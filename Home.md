@@ -50,4 +50,8 @@ Extra appreciation to patrons and community contributors who help keep this proj
 - Waffle
 - LazyPooch
 
+#### Creative Contributors
+##### Music Composition and Sound Design
+- Mushy Tomato
+
 > Don't see your name? Reach out on [Discord 🔗](https://discord.gg/jWeY3PWNXQ) if you’ve contributed and would like to be credited.
