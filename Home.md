@@ -54,7 +54,5 @@ Extra appreciation to patrons and community contributors who help keep this proj
 ##### Supporters ($1/month)
   * Waffle
   * LazyPooch
-##### Members ($0/month)
-  * It looks like no one’s joined the free tier yet. Be the first to get your name on this list!
 
 > Don't see your name? Reach out on [Discord 🔗](https://discord.gg/jWeY3PWNXQ) if you’ve contributed and would like to be credited.
