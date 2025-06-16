@@ -5,7 +5,7 @@ Vampirism is caused by a rare microscopic organism that feeds on blood and gradu
 
 ## Origin and Transmission
 
-Initially, the organism was a simple blood-borne parasite. Over time, it evolved to integrate itself into the host’s DNA. One of the first visible changes in infected hosts is the replacement of normal canine teeth with specialized fangs. These fangs are adapted to pierce the veins of other creatures, allowing the organism to pass from host to victim via blood.
+Initially, the organism was a simple blood-borne parasite. Over time, it evolved to integrate itself into the host's DNA. One of the first visible changes in infected hosts is the replacement of normal canine teeth with specialized fangs. These fangs are adapted to pierce the veins of other creatures, allowing the organism to pass from host to victim via blood.
 
 In its early stages, the organism does not compel the host to consume blood. However, it eventually developed mechanisms that encourage and enable blood consumption, providing nutritional benefits to the organism and increasing transmission opportunities.
 
@@ -23,14 +23,14 @@ In contrast, "living vampires" retain more of their original biology. They may e
 As evolution continued, the organism developed several advanced traits:
 
 - **Neuro-social Manipulation**: It began influencing brain regions associated with social interaction, making vampires more charismatic and persuasive.
-- **Magic Field Manipulation**: Small internal organs evolved to interact with the magic field, enhancing magical abilities. These organs emit magic waves, altering the host’s appearance to be more attractive to potential mates based on the host's soul's perception of attractiveness.
+- **Magic Field Manipulation**: Small internal organs evolved to interact with the magic field, enhancing magical abilities. These organs emit magic waves, altering the host's appearance to be more attractive to potential mates based on the host's soul's perception of attractiveness.
 - **Sexual Transmission**: To increase propagation, the organism also adapted to be transmitted sexually.
 
 Eventually, hosts gained the ability to fly through an evolved magic-based organ, further improving their ability to find food and mates.
 
 ## Thralls
 
-A more recent development is the creation of thralls. The organism produces a smaller, semi-dormant variant that functions like a magical parasitic fungus. This variant can infect another being’s brain, subtly controlling behavior to ensure obedience to the vampire. Through magical communication between the vampire and the parasite, some powers can even be granted to thralls.
+A more recent development is the creation of thralls. The organism produces a smaller, semi-dormant variant that functions like a magical parasitic fungus. This variant can infect another being's brain, subtly controlling behavior to ensure obedience to the vampire. Through magical communication between the vampire and the parasite, some powers can even be granted to thralls.
 
 If a vampire dies, any thralls they created remain alive. The parasite within them becomes active, turning all thralls into vampires.
 
