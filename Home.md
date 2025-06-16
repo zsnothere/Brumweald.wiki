@@ -51,6 +51,8 @@ Extra appreciation to patrons and community contributors who help keep this proj
   * Mushy Tomato
 
 #### Patrons
+##### Insiders ($3/month)
+  * There are currently no Insiders. You could be the first on this list.
 ##### Supporters ($1/month)
   * Waffle
   * LazyPooch
