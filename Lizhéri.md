@@ -1,0 +1,4 @@
+![A divine-looking woman. She wears an elegant gown adorned with intricate embroidery, glowing gemstones, and floral accents. Her hair is braided and crowned with jeweled flowers, and her expression is serene yet intense.](https://media.discordapp.net/attachments/1234993922447642758/1305362878261362728/file-nWfW2JPDhLr247ccHPnFNCv7_1.webp?ex=68517faa&is=68502e2a&hm=4f54e832a9ae4e505073577c80389cbfd25436b1dbb06e1c64ac79487b75e9ed&=&format=webp&width=553&height=968)
+*AI-generated image. Public domain under U.S. law. No copyright claimed. [Learn more.](https://github.com/zsnothere/Mistwood/wiki/Licensing#why-ai-generated-images-are-public-domain)*
+
+Lizhéri is commonly seen as the goddess of youth, and is sometimes also seen as the goddess of beauty, growth, and romance.
