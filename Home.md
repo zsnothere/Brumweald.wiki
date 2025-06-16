@@ -55,6 +55,6 @@ Extra appreciation to patrons and community contributors who help keep this proj
   * Waffle
   * LazyPooch
 ##### Members ($0/month)
-  * There are currently no free supporters following Brumweald on Patreon. You could be the first to be on this list.
+  * There are currently no free supporters following Brumweald on Patreon. You could be the first.
 
 > Don't see your name? Reach out on [Discord 🔗](https://discord.gg/jWeY3PWNXQ) if you’ve contributed and would like to be credited.
