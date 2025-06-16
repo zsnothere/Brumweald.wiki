@@ -24,7 +24,7 @@ This wiki is a work in progress. While every effort is made to ensure accurate t
 
 # Reporting Missing Tags
 
-If you encounter a page that you believe should have a content warning or link tag but doesn’t, please report it via [Discord 🔗](https://discord.gg/jWeY3PWNXQ). Feedback is always appreciated and helps improve the experience for others.
+If you encounter a page that you believe should have a content warning or link tag but doesn't, please report it via [Discord 🔗](https://discord.gg/jWeY3PWNXQ). Feedback is always appreciated and helps improve the experience for others.
 
 # Other Tags & Navigation
 
