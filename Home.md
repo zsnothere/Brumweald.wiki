@@ -48,6 +48,6 @@ Extra appreciation to patrons and community contributors who help keep this proj
 
 #### Patrons
 - Waffle
-- Jim Reitano
+- LazyPooch
 
 > Don't see your name? Reach out on [Discord 🔗](https://discord.gg/jWeY3PWNXQ) if you’ve contributed and would like to be credited.
