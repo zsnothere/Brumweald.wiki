@@ -8,7 +8,7 @@ Whether you're here to read, research, or just explore, this is your portal into
 
 ## ⚠️ Disclaimer
 
-Brumweald contains fictional cultures and belief systems, including behaviors or values that may be morally complex or disturbing. Their inclusion is not an endorsement. This wiki documents the world as it exists within its fiction, not as a reflection of the author’s views.
+Brumweald contains fictional cultures and belief systems, including behaviors or values that may be morally complex or disturbing. Their inclusion is not an endorsement. This wiki documents the world as it exists within its fiction, not as a reflection of the author's views.
 
 ## ⚖️ License and Usage
 
@@ -22,7 +22,7 @@ If you have questions about the license or usage, feel free to ask them on the [
 
 This is a work in progress. Some pages may be incomplete, placeholders, or under construction.
 
-So far, only about four months' worth of notes (about 463 of them) have been transferred from over a year of accumulated material (summing up to approximately 1,363 notes). Most of Brumweald’s content still exists in external documents or rough outlines and will be added gradually.
+So far, only about four months' worth of notes (about 463 of them) have been transferred from over a year of accumulated material (summing up to approximately 1,363 notes). Most of Brumweald's content still exists in external documents or rough outlines and will be added gradually.
 
 ## 💖 Support the Project
 
@@ -57,4 +57,4 @@ Extra appreciation to patrons and community contributors who help keep this proj
 ##### Members ($0/month)
   * There are currently no free supporters following Brumweald on Patreon. You could be the first.
 
-> Don't see your name? Reach out on [Discord 🔗](https://discord.gg/jWeY3PWNXQ) if you’ve contributed and would like to be credited.
+> Don't see your name? Reach out on [Discord 🔗](https://discord.gg/jWeY3PWNXQ) if you've contributed and would like to be credited.
