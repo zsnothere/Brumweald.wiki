@@ -47,6 +47,7 @@ Extra appreciation to patrons and community contributors who help keep this proj
 ### Contributors and Supporters
 
 #### Patrons
+##### Supporters ($1/month)
 - Waffle
 - LazyPooch
 
