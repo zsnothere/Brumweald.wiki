@@ -26,7 +26,7 @@ So far, only about four months' worth of notes (about 463 of them) have been tra
 
 ## 💖 Support the Project
 
-If you'd like to support the development of Brumweald and help ensure its continued growth, consider becoming a patron on [Patreon 🔗](https://www.patreon.com/c/Brumweald). All contributions help, and patrons occasionally get:
+If you'd like to support the development of Brumweald and help ensure its continued growth, consider becoming a patron on [Patreon 🔗](https://www.patreon.com/c/Brumweald). Support starts at just $1/month, and even free Members ($0/month) get access to occasional public updates and posts. All contributions help, and patrons occasionally get:
   * Early access to select content, updates, or tools
   * Polls to help shape future worldbuilding and story decisions
   * Exclusive behind-the-scenes content, ideas, and prototypes
@@ -46,13 +46,15 @@ Extra appreciation to patrons and community contributors who help keep this proj
 
 ### Contributors and Supporters
 
-#### Patrons
-##### Supporters ($1/month)
-- Waffle
-- LazyPooch
-
 #### Creative Contributors
 ##### Music Composition and Sound Design
-- Mushy Tomato
+  * Mushy Tomato
+
+#### Patrons
+##### Supporters ($1/month)
+  * Waffle
+  * LazyPooch
+##### Members ($0/month)
+  * It looks like no one’s joined the free tier yet. Be the first to get your name on this list!
 
 > Don't see your name? Reach out on [Discord 🔗](https://discord.gg/jWeY3PWNXQ) if you’ve contributed and would like to be credited.
