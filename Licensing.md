@@ -55,7 +55,7 @@ Under U.S. copyright law, works must be created by a human author in order to qu
   [Official Ruling Summary – U.S. Copyright Office 🔗](https://www.documentcloud.org/documents/23674142-zarya-of-the-dawn-final-ruling)
 
   * **Naruto v. Slater (The Monkey Selfie Case)**  
-  > A monkey took a selfie using a photographer’s camera. The court ruled that non-human entities cannot own copyrights, and the photographer could not claim copyright either.  
+  > A monkey took a selfie using a photographer's camera. The court ruled that non-human entities cannot own copyrights, and the photographer could not claim copyright either.  
   [Ninth Circuit Court Ruling – 2018 🔗](https://cdn.ca9.uscourts.gov/datastore/opinions/2018/04/23/16-15469.pdf)
 
   * **Community for Creative Non-Violence v. Reid (1989)**  
@@ -64,7 +64,7 @@ Under U.S. copyright law, works must be created by a human author in order to qu
 
 ### Summary
 
-Because AI-generated content is not authored by a human, it is not eligible for copyright protection under U.S. law and is thus considered [public domain 🔗](https://www.copyright.gov/help/faq/faq-definitions.html#publicdomain). The AI-generated images on this wiki fall into this category. They are not covered by the wiki’s [CC BY-SA license 4.0 🔗](https://creativecommons.org/licenses/by-sa/4.0/). Captions are used to indicate [public domain 🔗](https://www.copyright.gov/help/faq/faq-definitions.html#publicdomain) status. If any images lack this note, feel free to [notify via Discord 🔗](https://discord.gg/jWeY3PWNXQ) so the entry can be updated.
+Because AI-generated content is not authored by a human, it is not eligible for copyright protection under U.S. law and is thus considered [public domain 🔗](https://www.copyright.gov/help/faq/faq-definitions.html#publicdomain). The AI-generated images on this wiki fall into this category. They are not covered by the wiki's [CC BY-SA license 4.0 🔗](https://creativecommons.org/licenses/by-sa/4.0/). Captions are used to indicate [public domain 🔗](https://www.copyright.gov/help/faq/faq-definitions.html#publicdomain) status. If any images lack this note, feel free to [notify via Discord 🔗](https://discord.gg/jWeY3PWNXQ) so the entry can be updated.
 
 # License Exceptions
 
