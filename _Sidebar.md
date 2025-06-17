@@ -14,6 +14,7 @@
   * *More to explore coming soon. For now, check the Pages sidebar for more topics to explore.*
 
 ### **Recently Added:**
+  * [Evan](Evan)
   * [Dengori](Dengori)
 
 ---
