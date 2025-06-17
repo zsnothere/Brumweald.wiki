@@ -6,7 +6,24 @@ The [Khanwis](Khanwis) view time as flowing up [Kac](Kac), the tallest mountain 
 
 ## Naming System
 
-People in Khinhatt have a given name, something chosen by their mother, often disyllabic. They also have a matronymic with a gendered suffix. The masculine suffix is "-wokh" and the feminine suffix is "-sin".
+People in Khinhatt are given a personal name, typically chosen by their mother and often disyllabic. They also carry a matronymic surname, derived from their mother's name and marked with a gendered suffix:
+
+- Masculine suffix: -wokh
+- Feminine suffix: -sin
+
+For example, the son of someone named Denkhan would have the surname Denkhanwokh, while her daughter would be Denwkhansin.
+
+### Linguistic Constraints and Exceptions
+
+Due to the structure of Khikhow, the language spoken in Khinhatt, standard matronymics occasionally conflict with phonological rules, particularly when the mother's name ends in a sound that doesn't accommodate the gendered suffix cleanly (For example, Khenwes + -sin). To resolve this, the mother's matronymic is used with a suffix, instead of her given name. To avoid excessively long or linguistically awkward names due to suffix stacking or repetition, the following simplifications apply:
+- Three instances of “sin” (after the first) compress to wekh
+- Three instances of “wekh” compress to khow
+- Three instances of “khow” compress to khew
+
+There is one notable irregularity:
+- If khow would be followed by the suffix -wokh, it becomes wokhwokh instead of khowwokh.
+
+These transformations help keep names structurally sound within Khikhow's strict syllable rules while maintaining the cultural lineage encoded in naming.
 
 ## Military
 
