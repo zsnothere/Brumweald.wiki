@@ -14,9 +14,9 @@
   * *More to explore coming soon. For now, check the Pages sidebar for more topics to explore.*
 
 ### **Recently Added:**
+  * [Uvüm Religion](https://github.com/zsnothere/Brumweald/wiki/Uvu%CC%88m-Religion)
   * [Lizhéri](Lizhéri)
   * [Vomeri](Vomeri)
-  * [Souls](Souls)
 
 ---
 
