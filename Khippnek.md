@@ -1,0 +1,2 @@
+![A serious-looking man with dark hair and a faint stubble, wearing a collared shirt, maroon tie, and a beige utility jacket with shoulder straps.](https://media.discordapp.net/attachments/1234993922447642758/1326785856723488819/file-5gPMWZHQsH7csYqLLzXDcV.webp?ex=6852f85e&is=6851a6de&hm=98fb6141d69ba384282d481bdcc915c6de4669ee9656b2a7bf8602aaa84ffa33&=&format=webp&width=968&height=968)
+*AI-generated image. Public domain under U.S. law. No copyright claimed. [Learn more.](https://github.com/zsnothere/Mistwood/wiki/Licensing#why-ai-generated-images-are-public-domain)*
