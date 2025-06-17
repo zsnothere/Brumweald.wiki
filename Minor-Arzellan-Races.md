@@ -1,6 +1,6 @@
 # Minor Arzellan Races
 
-## Changelings
+## Shape Shifters
 
 ## Limkȧ
 
