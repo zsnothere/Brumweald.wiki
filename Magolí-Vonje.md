@@ -2,3 +2,6 @@
 *AI-generated image. Public domain under U.S. law. No copyright claimed. [Learn more.](https://github.com/zsnothere/Mistwood/wiki/Licensing#why-ai-generated-images-are-public-domain)*
 
 Magolí Vërinwokh was blessed heavily with [soul magic](Soul-Anomalies). She inherited some of her mother's extended life, for one. She also has a calming and healing effect on those around her, as well as a strong bond with nature. Most interestingly, she can enter people's dreams, interacting with them as though she were in a lucid dream with control over herself, but not the dream as a whole.
+
+![An elegant, mature lizardfolk woman with smooth, white scales and expressive dark eyes. Her long, blonde hair is styled in soft waves, adorned with a small arrangement of flowers. She wears an off-the-shoulder, fitted gown in muted beige and bronze tones with a high choker necklace and ornate embroidery. Her posture is poised and graceful.](https://media.discordapp.net/attachments/1234993922447642758/1353075041386102867/file-Htb9zqVXjsHYnzw5pkk14j.png?ex=68530754&is=6851b5d4&hm=f6f79450efd2816ec58ad6cc805552b7ecfefc1fec1d3a6c96bdcac9dd3a7267&=&format=webp&quality=lossless&width=968&height=968)
+*AI-generated image. Public domain under U.S. law. No copyright claimed. [Learn more.](https://github.com/zsnothere/Mistwood/wiki/Licensing#why-ai-generated-images-are-public-domain)*
