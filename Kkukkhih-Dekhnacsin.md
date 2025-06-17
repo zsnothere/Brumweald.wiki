@@ -1,0 +1,2 @@
+![A stern-looking woman with striking green eyes and dark hair tied back, dressed in tactical black clothing with a bulletproof vest.](https://media.discordapp.net/attachments/1234993922447642758/1326780885361496074/file-DFAqib6bDSB2y9DP1QbnJn.webp?ex=6852f3bd&is=6851a23d&hm=0fd611097fa2f76dd2e3382bd38233b28e4cd0a40e75fb7295f813cfaa0893bc&=&format=webp&width=968&height=968)
+*AI-generated image. Public domain under U.S. law. No copyright claimed. [Learn more.](https://github.com/zsnothere/Mistwood/wiki/Licensing#why-ai-generated-images-are-public-domain)*
