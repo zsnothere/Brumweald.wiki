@@ -14,6 +14,7 @@
   * *More to explore coming soon. For now, check the Pages sidebar for more topics to explore.*
 
 ### **Recently Added:**
+  * [Minor Arzellan Races](minor-arzellan-races)
   * [Evan](Evan)
   * [Dengori](Dengori)
 
