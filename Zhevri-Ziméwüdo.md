@@ -1,0 +1,3 @@
+![A regal young man with a trimmed beard and wavy brown hair, wearing a gold crown with fleur-de-lis details. He is dressed in a deep red buttoned tunic with a dark green cloak fastened by an ornate gold brooch. His expression is calm and confident, set against a plain brown background, giving the impression of a royal portrait.](https://media.discordapp.net/attachments/1234993922447642758/1356388924892647706/raw.png?ex=68533820&is=6851e6a0&hm=a9e3cb5fb3e2d6e37181d8a8b749020ec1477d4ebdc3f89a6088c062b56710e3&=&format=webp&quality=lossless&width=645&height=968)
+
+*AI-generated image. Public domain under U.S. law. No copyright claimed. [Learn more.](https://github.com/zsnothere/Mistwood/wiki/Licensing#why-ai-generated-images-are-public-domain)*
