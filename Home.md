@@ -4,7 +4,7 @@ Brumweald, also known as Mistwood, is a fictional world designed for storytellin
 
 Whether you're here to read, research, or just explore, this is your portal into the ever-evolving realm of Brumweald.
 
-> ♿ This wiki aims to be accessible. If you experience difficulty using it, [let us know on Discord 🔗](https://discord.gg/tvMFcsNX4p) or contact the creator.
+> ♿ This wiki aims to be accessible. If you experience difficulty using it, [let us know on Discord 🔗](https://discord.gg/jWeY3PWNXQ) or contact the creator.
 
 ## ⚠️ Disclaimer
 
@@ -16,7 +16,7 @@ All content on this wiki is licensed under the
 [**Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)** 🔗](https://creativecommons.org/licenses/by-sa/4.0/).
 This allows others to share and adapt the material for any purpose, even commercially, as long as appropriate credit is given and any derivative works are licensed under the same terms. Check the [Licensing & Attribution](Licensing) page for more information.
 
-If you have questions about the license or usage, feel free to ask them on the [Discord server 🔗](https://discord.gg/kexdy7bcn6).
+If you have questions about the license or usage, feel free to ask them on the [Discord server 🔗](https://discord.gg/jWeY3PWNXQ).
 
 ## 🛠️ Notes
 
@@ -59,4 +59,4 @@ Extra appreciation to patrons and community contributors who help keep this proj
 ##### Members ($0/month)
   * There are currently no free supporters following Brumweald on Patreon. You could be the first.
 
-> Don't see your name? Reach out on [Discord 🔗](https://discord.gg/ae4Tpk6BDX) if you've contributed and would like to be credited.
+> Don't see your name? Reach out on [Discord 🔗](https://discord.gg/jWeY3PWNXQ) if you've contributed and would like to be credited.
