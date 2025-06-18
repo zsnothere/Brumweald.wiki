@@ -24,4 +24,4 @@
 
 [⚖️ Licensing & Attribution](Licensing)
 
-[💬 Join the Discord 🔗](https://discord.gg/6fjCHTyZKu)
+[💬 Join the Discord 🔗](https://discord.gg/jWeY3PWNXQ)
