@@ -49,6 +49,8 @@ Extra appreciation to patrons and community contributors who help keep this proj
 #### Creative Contributors
 ##### Music Composition and Sound Design
   * Mushy Tomato
+##### Art and Visual Design
+  * [Red](https://www.tiktok.com/@redthe6thwarrior?_t=ZP-8xTNmj9XwaN&_r=1)
 
 #### Patrons
 ##### Insiders ($3/month)
