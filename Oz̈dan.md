@@ -1,0 +1,1 @@
+<img width="1024" height="1536" alt="A khakhken with vibrant green scales, large blue eyes, and glowing translucent wings. He has short brown hair styled into a neat quiff and wears a simple, cream-colored robe with a gold sash." src="https://github.com/user-attachments/assets/c8ebb6fe-3689-46c4-b435-e3d8fc209a1c" />
